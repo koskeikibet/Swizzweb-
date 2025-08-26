@@ -1,0 +1,34 @@
+.card-scroll-container {
+  width: 100%;
+  overflow: hidden;
+  padding: 2rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+.card-scroll-track {
+  display: flex;
+  gap: 2rem;
+  animation: scrollLeft 60s linear infinite;
+  direction: rtl;
+  width: max-content;
+}
+
+.card-scroll-track > .service-item {
+  flex: 0 0 300px;
+  transform: scale(0.9);
+  transition: transform 0.4s ease-in-out;
+}
+
+.card-scroll-track > .service-item:nth-child(3n + 2) {
+  transform: scale(1.05);
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

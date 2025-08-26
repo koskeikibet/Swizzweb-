@@ -1,0 +1,135 @@
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+.header {
+  background-color: #0054a6;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.intro-section {
+  display: flex;
+  padding: 40px;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro-text {
+  flex: 1;
+  max-width: 600px;
+}
+
+.intro-text h2 {
+  margin: 10px 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.intro-text ul {
+  margin: 20px 0;
+  padding-left: 20px;
+}
+
+.intro-text ul li {
+  margin-bottom: 10px;
+}
+
+.quote-btn {
+  background-color: #003a80;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.intro-image {
+  flex: 1;
+  text-align: center;
+}
+
+.intro-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.services-section {
+  background-color: #f1f4fb;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+.service-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.service-card.full-width {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  grid-column: span 2;
+}
+
+.service-img img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+.service-content {
+  flex: 1;
+}
+/* Updated: services-section remains same */
+.services-section {
+  background-color: #f1f4fb;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+/* New: USSD block placed separately beneath */
+.ussd-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 40px;
+  gap: 30px;
+}
+
+.ussd-img {
+  flex: 1;
+  min-width: 300px;
+}
+
+.ussd-img img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.ussd-content {
+  flex: 2;
+}
